@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T04:17:43.345Z",
-  "displayUpdatedAt": "4 December 2026",
+  "generatedAt": "2026-12-05T11:58:23.825Z",
+  "displayUpdatedAt": "5 December 2026",
   "note": "Global figures are rounded estimates. Population and births are refreshed daily from public demographic datasets; language, country, religion, and genetics figures are reference values.",
   "stats": {
     "population": {
-      "value": 8322000000,
+      "value": 8323000000,
       "short": "8.3B",
       "label": "Hearts Beating Now",
       "source": "World Bank WDI SP.POP.TOTL 2025, adjusted with SP.POP.GROW 2025"
